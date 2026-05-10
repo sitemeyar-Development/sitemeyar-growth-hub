@@ -5,7 +5,7 @@ import { posts } from "@/data/posts";
 export const Route = createFileRoute("/blog/")({
   head: () => ({
     meta: [
-      { title: "Blog — Insights on SEO, AI Search & Growth | Sitemeyar" },
+      { title: "Blog, Insights on SEO, AI Search & Growth | Sitemeyar" },
       { name: "description", content: "Long-form, practical insights on website development, SEO, AEO, GEO, AI search, GBP and paid media." },
       { property: "og:title", content: "Sitemeyar Blog" },
       { property: "og:description", content: "Field notes from the growth frontline." },

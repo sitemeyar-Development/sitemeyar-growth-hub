@@ -7,8 +7,8 @@ import { MessageCircle, Mail, Facebook, Instagram, Linkedin, AtSign } from "luci
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — Book a Free Consultation | Sitemeyar" },
-      { name: "description", content: "Talk to Sitemeyar. Get a free audit, custom roadmap and a senior strategist on your project — usually within a few hours." },
+      { title: "Contact, Book a Free Consultation | Sitemeyar" },
+      { name: "description", content: "Talk to Sitemeyar. Get a free audit, custom roadmap and a senior strategist on your project, usually within a few hours." },
       { property: "og:title", content: "Contact Sitemeyar" },
       { property: "og:description", content: "Free audit + custom roadmap, delivered within 48 hours." },
     ],

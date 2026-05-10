@@ -10,7 +10,7 @@ export function LeadForm({ compact = false }: { compact?: boolean }) {
     setForm({ ...form, [k]: e.target.value });
 
   const text = () =>
-    `New Inquiry — Sitemeyar%0A%0ABusiness: ${form.business}%0AContact: ${form.name}%0APhone: ${form.phone}%0AWebsite: ${form.website}%0AEmail: ${form.email}%0AService: ${form.service}%0A%0AMessage:%0A${form.message}`;
+    `New Inquiry, Sitemeyar%0A%0ABusiness: ${form.business}%0AContact: ${form.name}%0APhone: ${form.phone}%0AWebsite: ${form.website}%0AEmail: ${form.email}%0AService: ${form.service}%0A%0AMessage:%0A${form.message}`;
 
   const onWhatsApp = (e: FormEvent) => {
     e.preventDefault();

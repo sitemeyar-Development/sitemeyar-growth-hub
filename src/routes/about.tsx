@@ -7,7 +7,7 @@ import { Download } from "lucide-react";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About — Build. Rank. Scale. | Sitemeyar" },
+      { title: "About, Build. Rank. Scale. | Sitemeyar" },
       { name: "description", content: "Sitemeyar is a digital growth agency with 5+ years of international experience helping brands build, rank and scale." },
       { property: "og:title", content: "About Sitemeyar" },
       { property: "og:description", content: "We help businesses build, rank, and scale through modern web, SEO, AI search and growth marketing." },
@@ -50,7 +50,7 @@ function AboutPage() {
       <section className="py-20">
         <div className="mx-auto max-w-7xl container-px grid md:grid-cols-3 gap-8">
           {[
-            { t: "Mission", d: "Help every business we touch build a digital presence that compounds — month after month." },
+            { t: "Mission", d: "Help every business we touch build a digital presence that compounds, month after month." },
             { t: "Approach", d: "Strategy → design → engineering → optimisation → growth. One accountable team." },
             { t: "Promise", d: "Real humans, transparent reporting, and outcomes you can take to your board." },
           ].map((b) => (
