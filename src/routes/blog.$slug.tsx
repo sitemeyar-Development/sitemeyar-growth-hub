@@ -1,6 +1,6 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/site/Layout";
-import { getPost, posts } from "@/data/posts";
+import { getPost, posts, type BlogPost } from "@/data/posts";
 import { useEffect, useState } from "react";
 import { ArrowLeft, ChevronRight } from "lucide-react";
 import { LeadForm } from "@/components/site/LeadForm";
@@ -43,7 +43,7 @@ export const Route = createFileRoute("/blog/$slug")({
 });
 
 function PostPage() {
-  const { post } = Route.useLoaderData();
+  const { post } = Route.useLoaderData() as { post: BlogPost };
   const [progress, setProgress] = useState(0);
   useEffect(() => {
     const onScroll = () => {
