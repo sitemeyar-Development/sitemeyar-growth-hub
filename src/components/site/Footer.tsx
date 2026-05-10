@@ -1,13 +1,19 @@
 import { Link } from "@tanstack/react-router";
 import { Facebook, Instagram, Linkedin, MessageCircle, Mail, AtSign } from "lucide-react";
-import logo from "@/assets/sitemeyar-logo.jpg";
+import mark from "@/assets/sitemeyar-mark.png";
 
 export function Footer() {
   return (
     <footer className="border-t border-border bg-surface">
       <div className="mx-auto max-w-7xl container-px py-16 grid gap-10 md:grid-cols-5">
         <div className="md:col-span-2 space-y-4">
-          <img src={logo} alt="Sitemeyar" className="h-9 w-auto" />
+          <Link to="/" className="inline-flex items-center gap-2">
+            <img src={mark} alt="Sitemeyar" className="h-9 w-9 object-contain" />
+            <div className="leading-tight">
+              <span className="block text-lg font-bold tracking-tight text-foreground">Sitemeyar</span>
+              <span className="block text-[11px] font-semibold tracking-wider text-primary uppercase">Build. Rank. Scale.</span>
+            </div>
+          </Link>
           <p className="text-sm text-ink-muted max-w-sm">
             Sitemeyar is a result-focused digital growth agency helping businesses
             build, rank, and scale through modern websites, SEO, AI search and
