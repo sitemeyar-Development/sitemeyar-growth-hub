@@ -54,8 +54,8 @@ export function Footer() {
         <div>
           <h4 className="text-sm font-semibold mb-3">Contact</h4>
           <ul className="space-y-2 text-sm text-ink-muted">
-            <li className="flex items-center gap-2"><MessageCircle className="h-4 w-4 text-primary" /> 01532202824</li>
-            <li className="flex items-center gap-2"><Mail className="h-4 w-4 text-primary" /> sitemeyar.work@gmail.com</li>
+            <li className="flex items-center gap-2"><MessageCircle className="h-4 w-4 text-primary" /><span>01532202824</span></li>
+            <li className="flex items-center gap-2"><Mail className="h-4 w-4 text-primary" /><span>sitemeyar.work@gmail.com</span></li>
           </ul>
           <div className="flex items-center gap-3 mt-4">
             <a href="https://www.facebook.com/sitemeyar" aria-label="Facebook" target="_blank" rel="noreferrer" className="p-2 rounded-full border border-border hover:text-primary"><Facebook className="h-4 w-4" /></a>
