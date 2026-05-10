@@ -6,10 +6,10 @@ import { FinalCTA } from "@/components/site/FinalCTA";
 export const Route = createFileRoute("/portfolio")({
   head: () => ({
     meta: [
-      { title: "Portfolio — Web, SEO and GBP Case Studies | Sitemeyar" },
+      { title: "Portfolio, Web, SEO and GBP Case Studies | Sitemeyar" },
       { name: "description", content: "Browse Sitemeyar's portfolio: websites, SEO and GBP results across travel, real estate, healthcare, e-commerce and more." },
       { property: "og:title", content: "Sitemeyar Portfolio" },
-      { property: "og:description", content: "Real builds, real results — across 12+ countries and 18+ industries." },
+      { property: "og:description", content: "Real builds, real results, across 12+ countries and 18+ industries." },
     ],
   }),
   component: PortfolioPage,
@@ -23,7 +23,7 @@ function PortfolioPage() {
         <div className="relative mx-auto max-w-7xl container-px">
           <p className="text-xs font-semibold tracking-widest uppercase text-primary">Portfolio</p>
           <h1 className="mt-3 text-4xl md:text-6xl font-bold tracking-tight max-w-3xl">Selected work, real results.</h1>
-          <p className="mt-5 text-lg text-ink-muted max-w-2xl">Travel, real estate, healthcare, dental, legal, e-commerce, interior design — every project shipped to drive measurable business outcomes.</p>
+          <p className="mt-5 text-lg text-ink-muted max-w-2xl">Travel, real estate, healthcare, dental, legal, e-commerce, interior design, every project shipped to drive measurable business outcomes.</p>
         </div>
       </section>
       <Portfolio />

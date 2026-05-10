@@ -12,7 +12,7 @@ export function FinalCTA() {
           </h2>
           <p className="mt-5 text-ink-muted text-lg max-w-xl">
             Get a free strategy session and a personalised growth audit. No fluff, no
-            pushy sales — just a clear, prioritised plan you can act on this week.
+            pushy sales, just a clear, prioritised plan you can act on this week.
           </p>
           <ul className="mt-6 space-y-2 text-sm text-ink-muted">
             <li>• 30-minute discovery call with a senior strategist</li>

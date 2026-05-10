@@ -1,13 +1,19 @@
 import { Link } from "@tanstack/react-router";
 import { Facebook, Instagram, Linkedin, MessageCircle, Mail, AtSign } from "lucide-react";
-import logo from "@/assets/sitemeyar-logo.jpg";
+import mark from "@/assets/sitemeyar-mark.png";
 
 export function Footer() {
   return (
     <footer className="border-t border-border bg-surface">
       <div className="mx-auto max-w-7xl container-px py-16 grid gap-10 md:grid-cols-5">
         <div className="md:col-span-2 space-y-4">
-          <img src={logo} alt="Sitemeyar" className="h-9 w-auto" />
+          <Link to="/" className="inline-flex items-center gap-2">
+            <img src={mark} alt="Sitemeyar" className="h-9 w-9 object-contain" />
+            <div className="leading-tight">
+              <span className="block text-lg font-bold tracking-tight text-foreground">Sitemeyar</span>
+              <span className="block text-[11px] font-semibold tracking-wider text-primary uppercase">Build. Rank. Scale.</span>
+            </div>
+          </Link>
           <p className="text-sm text-ink-muted max-w-sm">
             Sitemeyar is a result-focused digital growth agency helping businesses
             build, rank, and scale through modern websites, SEO, AI search and
@@ -48,8 +54,8 @@ export function Footer() {
         <div>
           <h4 className="text-sm font-semibold mb-3">Contact</h4>
           <ul className="space-y-2 text-sm text-ink-muted">
-            <li className="flex items-center gap-2"><MessageCircle className="h-4 w-4 text-primary" /> 01532202824</li>
-            <li className="flex items-center gap-2"><Mail className="h-4 w-4 text-primary" /> sitemeyar.work@gmail.com</li>
+            <li className="flex items-center gap-2"><MessageCircle className="h-4 w-4 text-primary" /><span>01532202824</span></li>
+            <li className="flex items-center gap-2"><Mail className="h-4 w-4 text-primary" /><span>sitemeyar.work@gmail.com</span></li>
           </ul>
           <div className="flex items-center gap-3 mt-4">
             <a href="https://www.facebook.com/sitemeyar" aria-label="Facebook" target="_blank" rel="noreferrer" className="p-2 rounded-full border border-border hover:text-primary"><Facebook className="h-4 w-4" /></a>

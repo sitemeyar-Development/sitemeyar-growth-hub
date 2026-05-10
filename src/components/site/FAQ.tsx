@@ -2,14 +2,14 @@ import { useState } from "react";
 import { Plus, Minus } from "lucide-react";
 
 export const faqs = [
-  { q: "How long does it take to rank on Google?", a: "Most clients see meaningful movement in 60–90 days, with strong compounding growth between months 4–9. Local GBP results often appear within the first 30 days." },
-  { q: "What is AI Search Optimization (AEO/GEO)?", a: "AEO and GEO prepare your brand to appear inside AI answers from ChatGPT, Gemini, Perplexity and AI Overviews — using semantic content, schema and entity-based optimisation." },
+  { q: "How long does it take to rank on Google?", a: "Most clients see meaningful movement in 60-90 days, with strong compounding growth between months 4-9. Local GBP results often appear within the first 30 days." },
+  { q: "What is AI Search Optimization (AEO/GEO)?", a: "AEO and GEO prepare your brand to appear inside AI answers from ChatGPT, Gemini, Perplexity and AI Overviews, using semantic content, schema and entity-based optimisation." },
   { q: "Do you work with international clients?", a: "Yes. We've shipped projects across 12+ countries including the UAE, USA, UK and India. Async-friendly with weekly syncs." },
-  { q: "How is GBP optimization different from regular SEO?", a: "GBP focuses on the local map pack — categories, services, posts, photos, reviews, geo-relevance — to drive calls, directions and walk-ins from your area." },
+  { q: "How is GBP optimization different from regular SEO?", a: "GBP focuses on the local map pack, categories, services, posts, photos, reviews, geo-relevance, to drive calls, directions and walk-ins from your area." },
   { q: "Can you manage paid ads with SEO?", a: "Absolutely. Our growth retainers blend SEO, GBP and paid ads with shared tracking so each channel amplifies the others." },
-  { q: "Do you provide visual content with marketing?", a: "Yes — brand-aligned graphics, ad creatives and AI-assisted visual systems are built in to most engagements." },
+  { q: "Do you provide visual content with marketing?", a: "Yes, brand-aligned graphics, ad creatives and AI-assisted visual systems are built in to most engagements." },
   { q: "Will my website be mobile-friendly and fast?", a: "Every site we ship targets >90 PageSpeed, perfect responsive layouts, and Core Web Vitals in the green." },
-  { q: "What does a custom package include?", a: "Anything off the standard menu — custom stack websites, multi-region SEO, large e-commerce builds. Just message us on WhatsApp." },
+  { q: "What does a custom package include?", a: "Anything off the standard menu, custom stack websites, multi-region SEO, large e-commerce builds. Just message us on WhatsApp." },
 ];
 
 export function FAQ() {

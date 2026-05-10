@@ -2,7 +2,7 @@ import { Star, Check } from "lucide-react";
 
 const reviews = [
   { name: "Rashed K.", role: "Founder, Cleaning Co.", text: "Calls from Google increased almost overnight after the GBP rebuild. Sitemeyar simply gets local SEO.", rating: 5, type: "review" },
-  { name: "Maya I.", role: "Marketing Lead, Clinic", text: "The website is finally a real sales asset — fast, clear, and converting. Booked appointments are up 3.4×.", rating: 5, type: "review" },
+  { name: "Maya I.", role: "Marketing Lead, Clinic", text: "The website is finally a real sales asset, fast, clear, and converting. Booked appointments are up 3.4×.", rating: 5, type: "review" },
   { name: "Daniel S.", role: "E-com Owner", text: "Best agency we've worked with. Strategy → execution → reporting was tight. ROAS is now consistent.", rating: 5, type: "review" },
 ];
 
@@ -19,7 +19,7 @@ export function Testimonials() {
         <div>
           <p className="text-xs font-semibold tracking-widest uppercase text-primary">Loved by operators</p>
           <h2 className="mt-3 text-3xl md:text-5xl font-bold tracking-tight">Results that earn referrals.</h2>
-          <p className="mt-4 text-ink-muted">From local clinics to enterprise real-estate brands, our clients keep coming back — and bringing friends.</p>
+          <p className="mt-4 text-ink-muted">From local clinics to enterprise real-estate brands, our clients keep coming back, and bringing friends.</p>
 
           <div className="mt-8 space-y-4">
             {reviews.map((r) => (
@@ -28,7 +28,7 @@ export function Testimonials() {
                   {Array.from({ length: r.rating }).map((_, i) => <Star key={i} className="h-4 w-4 fill-current" />)}
                 </div>
                 <p className="mt-3 text-sm leading-relaxed">"{r.text}"</p>
-                <p className="mt-3 text-xs text-ink-muted"><span className="font-semibold text-foreground">{r.name}</span> — {r.role}</p>
+                <p className="mt-3 text-xs text-ink-muted"><span className="font-semibold text-foreground">{r.name}</span>, {r.role}</p>
               </div>
             ))}
           </div>

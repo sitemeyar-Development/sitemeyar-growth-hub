@@ -4,10 +4,10 @@ const items = [
   { icon: Brain, title: "Strategy + Design Combined", desc: "Every pixel and every word is anchored to a measurable business outcome." },
   { icon: Code2, title: "SEO-Friendly Development", desc: "Semantic, fast, accessible builds engineered for Core Web Vitals and rankings." },
   { icon: Sparkles, title: "AI Search Optimization Ready", desc: "AEO and GEO frameworks so you appear in ChatGPT, Gemini and Perplexity answers." },
-  { icon: Target, title: "Business-Focused Execution", desc: "We optimise for revenue and qualified leads — not vanity metrics." },
+  { icon: Target, title: "Business-Focused Execution", desc: "We optimise for revenue and qualified leads, not vanity metrics." },
   { icon: TrendingUp, title: "Conversion-Driven Systems", desc: "CRO, analytics and tracking woven into every project from day one." },
   { icon: Users, title: "Human Support", desc: "A senior strategist on every account. Real humans on WhatsApp, not bots." },
-  { icon: Zap, title: "Fast Turnaround", desc: "Sprints that ship — most websites delivered in 7–25 days." },
+  { icon: Zap, title: "Fast Turnaround", desc: "Sprints that ship, most websites delivered in 7-25 days." },
   { icon: LayoutGrid, title: "Modern Design Systems", desc: "Brand-aligned, scalable design systems that grow with your business." },
 ];
 

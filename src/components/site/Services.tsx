@@ -27,7 +27,7 @@ const services = [
   {
     icon: Megaphone,
     title: "Paid Ads",
-    desc: "Meta, Google and YouTube campaigns engineered around ROAS — with creative, tracking and CRO baked in.",
+    desc: "Meta, Google and YouTube campaigns engineered around ROAS, with creative, tracking and CRO baked in.",
     benefit: "Predictable lead flow.",
     span: "lg:col-span-2",
   },
@@ -50,7 +50,7 @@ export function Services() {
             A complete growth system, not a list of services.
           </h2>
           <p className="mt-4 text-ink-muted">
-            Every engagement combines strategy, design, engineering and SEO so your investment compounds — month after month.
+            Every engagement combines strategy, design, engineering and SEO so your investment compounds, month after month.
           </p>
         </div>
 

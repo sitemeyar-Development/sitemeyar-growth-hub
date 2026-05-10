@@ -7,7 +7,7 @@ import { Link } from "@tanstack/react-router";
 export const Route = createFileRoute("/packages")({
   head: () => ({
     meta: [
-      { title: "Packages — Website, SEO and GBP Pricing | Sitemeyar" },
+      { title: "Packages, Website, SEO and GBP Pricing | Sitemeyar" },
       { name: "description", content: "Transparent monthly packages for website development, SEO and Google Business Profile optimization. Starter, Growth and Enterprise tiers." },
       { property: "og:title", content: "Sitemeyar Packages" },
       { property: "og:description", content: "Transparent pricing for websites, SEO and GBP. Pick a tier or request a custom plan." },
@@ -20,9 +20,9 @@ const groups = [
   {
     name: "Website Development",
     tiers: [
-      { name: "New Entrepreneur", price: "BDT 14,999", interval: "one-time", items: ["3 page website", "Mobile friendly", "Basic design", "Lead capture setup", "SEO feature ready", "Secure setup", "Delivery — 7 days"] },
-      { name: "Growing Business", price: "BDT 24,999", interval: "/ month", featured: true, badge: "Most Popular", items: ["7 page website", "Custom design", "Mobile friendly", "Speed optimised", "SEO setup ready", "Blog page", "Security setup", "Lead capture", "Delivery — 15 days"] },
-      { name: "Market Leader", price: "BDT 39,999", interval: "/ month", items: ["10–12 page website", "Advanced design", "Mobile friendly", "Full SEO setup", "Blog page", "Proper layout", "Payment gateway", "Delivery — 20–25 days"] },
+      { name: "New Entrepreneur", price: "BDT 14,999", interval: "one-time", items: ["3 page website", "Mobile friendly", "Basic design", "Lead capture setup", "SEO feature ready", "Secure setup", "Delivery, 7 days"] },
+      { name: "Growing Business", price: "BDT 24,999", interval: "/ month", featured: true, badge: "Most Popular", items: ["7 page website", "Custom design", "Mobile friendly", "Speed optimised", "SEO setup ready", "Blog page", "Security setup", "Lead capture", "Delivery, 15 days"] },
+      { name: "Market Leader", price: "BDT 39,999", interval: "/ month", items: ["10-12 page website", "Advanced design", "Mobile friendly", "Full SEO setup", "Blog page", "Proper layout", "Payment gateway", "Delivery, 20-25 days"] },
     ],
   },
   {
@@ -76,7 +76,7 @@ function PackagesPage() {
         <div className="relative mx-auto max-w-7xl container-px text-center">
           <p className="text-xs font-semibold tracking-widest uppercase text-primary">Packages</p>
           <h1 className="mt-3 text-4xl md:text-6xl font-bold tracking-tight">Transparent pricing. <span className="text-gradient">Outsized outcomes.</span></h1>
-          <p className="mt-5 text-lg text-ink-muted max-w-2xl mx-auto">Choose a package that matches where you are — or contact us for a fully custom plan.</p>
+          <p className="mt-5 text-lg text-ink-muted max-w-2xl mx-auto">Choose a package that matches where you are, or contact us for a fully custom plan.</p>
           <div className="mt-6 inline-flex items-center gap-1 text-xs text-ink-muted">
             {[1,2,3,4,5].map(i=> <Star key={i} className="h-3.5 w-3.5 fill-primary text-primary" />)}
             <span className="ml-2">5.0 average client rating</span>
@@ -87,7 +87,7 @@ function PackagesPage() {
       {groups.map((g) => (
         <section key={g.name} className="py-16">
           <div className="mx-auto max-w-7xl container-px">
-            <h2 className="text-2xl md:text-3xl font-bold">{g.name} <span className="text-ink-muted">— Packages</span></h2>
+            <h2 className="text-2xl md:text-3xl font-bold">{g.name} <span className="text-ink-muted">, Packages</span></h2>
             <div className={`mt-8 grid gap-6 ${g.tiers.length === 2 ? "md:grid-cols-2 max-w-3xl" : "md:grid-cols-3"}`}>
               {g.tiers.map((t) => <Tier key={t.name} t={t} />)}
             </div>
