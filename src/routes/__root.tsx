@@ -1,4 +1,4 @@
-import faviconHref from "@/assets/sitemeyar-mark.png?url";
+import faviconHref from "@/assets/sitemeyar-mark-favicon.png?url";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
